@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+	--bg: #0a0a0f;
+	--bg-card: #12121a;
+	--bg-input: #1a1a2e;
+	--border: #2a2a3e;
+	--text: #e8e8f0;
+	--text-dim: #8888a0;
+	--accent: #0ea5e9;
+	--accent-glow: #38bdf8;
+	--accent-dim: #0c4a6e;
+	--success: #22c55e;
+	--warning: #f59e0b;
+	--error: #ef4444;
+	--font-mono: 'Space Mono', monospace;
+	--font-sans: 'Inter', -apple-system, sans-serif;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html, body {
+	font-family: var(--font-sans);
+	background: var(--bg);
+	color: var(--text);
+	min-height: 100vh;
+	overflow-x: hidden;
+}
+
+button {
+	cursor: pointer;
+	font-family: var(--font-sans);
+}
+
+input, textarea, select {
+	font-family: var(--font-sans);
+}
+
+a {
+	color: var(--accent-glow);
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
